@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\E_sante\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\controllers\\pharmaciencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\controllers\\pharmaciencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\authentification\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\authentification\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\repositories\\pharmacien_rep\\pharmacienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\repositories\\pharmacien_rep\\pharmacienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\repositories\\pharmacien_rep\\ipharmacienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\repositories\\pharmacien_rep\\ipharmacienrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\repositories\\patient_rep\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\repositories\\patient_rep\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\models\\pharmacien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\models\\pharmacien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\controllers\\ordonnancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\controllers\\ordonnancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|c:\\users\\dell\\source\\repos\\e_sante\\e_sante\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFED7286-ABEB-058C-CF4E-0AE1949F76AE}|E_sante\\E_sante.csproj|solutionrelative:e_sante\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPharmacienRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Repositories\\Pharmacien_Rep\\IPharmacienRepository.cs",
+              "RelativeDocumentMoniker": "E_sante\\Repositories\\Pharmacien_Rep\\IPharmacienRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Repositories\\Pharmacien_Rep\\IPharmacienRepository.cs",
+              "RelativeToolTip": "E_sante\\Repositories\\Pharmacien_Rep\\IPharmacienRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:34:18.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Repositories\\Patient_Rep\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "E_sante\\Repositories\\Patient_Rep\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Repositories\\Patient_Rep\\PatientRepository.cs",
+              "RelativeToolTip": "E_sante\\Repositories\\Patient_Rep\\PatientRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:24:25.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PharmacienController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Controllers\\PharmacienController.cs",
+              "RelativeDocumentMoniker": "E_sante\\Controllers\\PharmacienController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Controllers\\PharmacienController.cs",
+              "RelativeToolTip": "E_sante\\Controllers\\PharmacienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:15:15.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Authentification\\AuthController.cs",
+              "RelativeDocumentMoniker": "E_sante\\Authentification\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Authentification\\AuthController.cs",
+              "RelativeToolTip": "E_sante\\Authentification\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:59:58.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "E_sante\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "E_sante\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:07:58.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PharmacienRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Repositories\\Pharmacien_Rep\\PharmacienRepository.cs",
+              "RelativeDocumentMoniker": "E_sante\\Repositories\\Pharmacien_Rep\\PharmacienRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Repositories\\Pharmacien_Rep\\PharmacienRepository.cs",
+              "RelativeToolTip": "E_sante\\Repositories\\Pharmacien_Rep\\PharmacienRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:07:07.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdonnanceController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Controllers\\OrdonnanceController.cs",
+              "RelativeDocumentMoniker": "E_sante\\Controllers\\OrdonnanceController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Controllers\\OrdonnanceController.cs",
+              "RelativeToolTip": "E_sante\\Controllers\\OrdonnanceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:23:19.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "E_sante\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Models\\Patient.cs",
+              "RelativeToolTip": "E_sante\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:45:01.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pharmacien.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Models\\Pharmacien.cs",
+              "RelativeDocumentMoniker": "E_sante\\Models\\Pharmacien.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\E_sante\\E_sante\\Models\\Pharmacien.cs",
+              "RelativeToolTip": "E_sante\\Models\\Pharmacien.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:23:12.322Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
